@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    display:grid;
+    justify-content:center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url("https://www.shutterstock.com/image-vector/international-currency-exchange-conceptinternational-forex-260nw-1892578999.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.container{
+    min-height: 45vh;
+    width:56vh;
+    background-color:#0d1b2a;
+    border:2px solid #1b263b;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    color: #e0e1dd;
+    padding: 2rem;
+    border-radius: 2rem;
+    align-items: center;
+    margin-top: 2rem;
+}
+#country{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width:100%;
+    gap:15px;
+}
+#arrow{
+    font-size: 1.6rem;
+    color: #00e5ff;
+    curser:pointer;
+    transition:transform 0.2s ease-in-out;
+}
+#arrow.hover{
+    transform: scale(1.15);
+    text-shadow: 0 0 10 px rgba(0,229,255,0.8);
+}
+h1{
+    font-size:3rem;
+    color:#00e5ff;
+    text-shadow: 0 0 15px rgba(0,229,255,0.6);
+    margin: 0 0 1rem 0;
+    font-family: sans-serif;
+}
+input[type="text"],select{
+    background-color: #1b263b;
+    border:1px solid #415a77;
+    color:#ffffff;
+    padding:10px;
+    border-radius:8px;
+    font-size:1 rem;
+    outline:none;
+    width:100%;
+    box-sizing:border-box;
+}
+button{
+    background: linear-gradient(135deg,#00b4d8,#00e5ff);
+    color:#0d1b2a;
+    border:none;
+    padding:12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor:pointer;
+    margin-top: 1 rem;
+    width:90%;
+}
+.msg{
+    justify-content: center;
+    align-items: center;
+    width:100%
+}

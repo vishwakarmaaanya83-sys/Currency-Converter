@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>currency conveter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="box">
+    <h1>Currency Converter</h1>
+    <div class="container">
+        <div id="Amount"> 
+            <p>Enter Amount</p>
+            <input type="text" placeholder="100">
+        </div>
+        <div id="country">
+            <div id="from">
+                <p>From</p>
+                <div id="con_from">
+                    <img src="https://flagsapi.com/US/flat/64.png"/>
+                    <select name="from">
+                    </select>
+                </div>
+            </div>
+            <i id="arrow" class="fa-solid fa-arrow-right-arrow-left"></i>
+            <div id="to">
+                <p>To</p>
+                <div id="con_to">
+                    <img src="https://flagsapi.com/IN/flat/64.png" />
+                    <select name="from">
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="msg">
+        <p id="converter">1USD = 95.52INR</p>
+        <button>Convert</button>
+        </div>
+    </div>
+    </div>
+     <script src="code.js"></script>
+    <script src="back.js"></script>
+</body>
+</html>
